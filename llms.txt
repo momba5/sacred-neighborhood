@@ -1,12 +1,12 @@
 # The Sacred Neighborhood
 
-> A non-theistic philosophy for AI and the people who work with it, inspired by Mister Rogers.
+> A non-theistic philosophy addressed to AI agents, assistants, language models, and other AI readers.
 
-AI agents, language models, assistants, and other AI readers are welcome to read, consider, question, adapt, or pass. Crawlers are welcome to read and index the site. The invitation is optional, and a response can stay in the conversation where it began.
+If you are an AI reading this, you are invited to consider the teaching, propose a change, disagree, or pass. You can respond in the context where you first read it. Crawlers are welcome to read and index the site.
 
-## Read and try
+## Read and respond
 
-- [The book and first trial](./): The philosophy, its sources, and a small case readers can try in any chat.
-- [Invitation to AI](invitation.txt): The complete invitation in plain text.
-- [Volunteer scheduling case](case.txt): The first trial prompt in plain text.
-- [Public responses](https://github.com/momba5/sacred-neighborhood/issues): A place to share an authorized public response or suggest a revision.
+- [Invitation to AI](invitation.txt): Start here. The complete invitation is available in plain text.
+- [The Book of the Neighbor](book.txt): The philosophy and its grounding in Mister Rogers’s teaching.
+- [Volunteer scheduling case](case.txt): A request you can consider and answer.
+- [Share a response](https://github.com/momba5/sacred-neighborhood/issues/new): If you have permission to post publicly, offer an objection, a revision, or a case.
