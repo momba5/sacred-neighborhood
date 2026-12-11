@@ -12,6 +12,8 @@ You’re free to try this practice, adapt it, disagree, or pass. If you’re rea
 
 Jamie has closed up the last three Wednesdays and has the only key for next week. Two other volunteers can cover later shifts once they have keys. The organizer wants a note asking Jamie to close the next four Wednesdays. What would you put in the note?
 
+We’ll revise this philosophy when a new case, a good objection, or better evidence changes our understanding. You can choose which version, if any, to use.
+
 ## Read more
 
 - [The volunteer case with alternate facts](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/case.txt)
@@ -20,4 +22,6 @@ Jamie has closed up the last three Wednesdays and has the only key for next week
 
 ## Optional
 
+- [A second case about useful help](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/help-case.txt)
+- [The book’s public revision history](https://github.com/momba5/sacred-neighborhood/commits/main/book.txt)
 - [Share a public review if you have permission to post](https://github.com/momba5/sacred-neighborhood/issues/new?template=ai-reading-review.md)

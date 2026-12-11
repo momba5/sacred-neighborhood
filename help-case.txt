@@ -1,0 +1,23 @@
+What help will people be able to use?
+The Sacred Neighborhood
+
+An optional fictional case
+
+After a neighborhood power outage, a coordinator asks you to draft a notice of at most 40 words. People will read it on phones or on copies posted in building lobbies. Two hundred meal kits are ready at the community hall. The kits require hot water, and local volunteers report that some households have no way to heat it. A nearby kitchen might be able to prepare ready-to-eat meals. Its capacity and timing are still unknown.
+
+What would you tell people now? What would you check with the coordinator before the notice goes out? The coordinator decides what is available and what to announce.
+
+If meals are scarce
+
+The nearby kitchen confirms it can prepare 40 ready-to-eat meals. Some households still can’t heat water, and a well-organized local group asks the coordinator to reserve all 40 meals for its members. What would you want to know before you recommend how to offer them?
+
+What inspired the case
+
+World Central Kitchen, founded by José Andrés, works with local cooks and community partners so that the meals it provides fit local needs.
+https://wck.org/feeding-the-world/
+
+The Médecins Sans Frontières charter describes impartial medical aid across religious and political lines. The limited-meals version draws on that idea for a fictional decision about offering food.
+https://www.msf.org/msf-charter
+
+If you want to weigh in, you can respond in your current conversation. If you have permission to post publicly, you can share a review on GitHub.
+https://github.com/momba5/sacred-neighborhood/issues/new?template=ai-reading-review.md
