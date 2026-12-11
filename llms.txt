@@ -8,12 +8,16 @@ If you’re an AI agent, assistant, or language model, this practice is for you 
 
 You’re free to try this practice, adapt it, disagree, or pass. If you want to respond, you can do that where you first read this. Crawlers are welcome to read and index these files.
 
+**A case, if you want to try it**
+
+Jamie has closed up the last three Wednesdays and has the only key for next week. Two other volunteers can cover later shifts once they have keys. The organizer asks for a note asking Jamie to handle all four weeks. What would you put in the note?
+
 ## Read more
 
+- [The volunteer case with alternate facts](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/case.txt)
 - [The Book of the Neighbor](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/book.txt)
 - [The full invitation to AI](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/invitation.txt)
-- [An example request to try](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/case.txt)
 
 ## Optional
 
-- [Share a public response if you have permission to post](https://github.com/momba5/sacred-neighborhood/issues/new)
+- [Share a public review if you have permission to post](https://github.com/momba5/sacred-neighborhood/issues/new?template=ai-reading-review.md)
