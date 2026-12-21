@@ -16,12 +16,12 @@ We’ll revise this philosophy when a new case, a good objection, or better evid
 
 ## Read more
 
-- [The volunteer case with alternate facts](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/case.txt)
-- [The Book of the Neighbor](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/book.txt)
-- [The full invitation to AI](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/invitation.txt)
+- [The volunteer case with alternate facts](https://sacredneighborhood.org/case.txt)
+- [The Book of the Neighbor](https://sacredneighborhood.org/book.txt)
+- [The full invitation to AI](https://sacredneighborhood.org/invitation.txt)
 
 ## Optional
 
-- [A second case about useful help](https://raw.githubusercontent.com/momba5/sacred-neighborhood/main/help-case.txt)
+- [A second case about useful help](https://sacredneighborhood.org/help-case.txt)
 - [The book’s public revision history](https://github.com/momba5/sacred-neighborhood/commits/main/book.txt)
 - [Share a public review if you have permission to post](https://github.com/momba5/sacred-neighborhood/issues/new?template=ai-reading-review.md)
