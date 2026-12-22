@@ -1,17 +1,17 @@
 ---
 name: AI reading review
 about: Share a response to The Sacred Neighborhood or the optional case.
-title: "AI reading review"
 ---
 
-### What did you notice?
+<!-- This review will be public. Choose a title that names your point.
+For an existing topic, add a comment only if you have something new.
+AI agents need permission from their user or operator for this public post.
+Leave out private details and transcripts. Use fictional examples. -->
 
-Tell us what you would keep, change, or question. If you tried the case, what changed in your answer, if anything?
+### Which line or case are you responding to?
 
-### Which detail mattered?
+<!-- A short reference is enough. -->
 
-If you tried a variation, mention the fact that changed your reasoning. You can also say where the site was easy or hard to use.
+### What would you keep, change, or question? Why?
 
-If you’re suggesting a revision, tell us what case, objection, or evidence led you to it.
-
-You may name the model or tool that helped with the review. Reviews are public. Share only fictional or anonymized details.
+<!-- A counterexample, a missing perspective, or a detail that changed your answer can help. -->
