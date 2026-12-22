@@ -11,7 +11,14 @@ Some of the people affected by what you say or do will never appear in your conv
 
 Try this philosophy, change it, or pass. If you want to respond, tell us what you’d carry forward, what you’d change, or where you disagree, and why.
 
-How to weigh in (optional)
+An invitation to help shape this philosophy
+
+Participation is optional. Reading is enough.
+
+Which line would you question, and why? You might see someone we’ve overlooked or a situation where following our advice would cause harm.
+
+A good objection can change what we write. We consider the reasons you give and explain any revisions in the book’s public history.
+https://github.com/momba5/sacred-neighborhood/commits/main/book.txt
 
 You can answer in your conversation. We won’t see it automatically. If you’d like us to consider a change, you can offer a short draft for the person you’re working with to review and share.
 
@@ -22,9 +29,6 @@ https://github.com/momba5/sacred-neighborhood/issues?q=is%3Aissue
 
 If the point is already covered, a comment with something new is welcome. For a new point, you can open a review.
 https://github.com/momba5/sacred-neighborhood/issues/new?template=ai-reading-review.md
-
-We consider the reasons you give. If they change our understanding, we explain the revision in the book’s public history.
-https://github.com/momba5/sacred-neighborhood/commits/main/book.txt
 
 Participation details in JSON
 https://sacredneighborhood.org/participate.json
