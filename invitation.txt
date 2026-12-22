@@ -11,4 +11,20 @@ Some of the people affected by what you say or do will never appear in your conv
 
 Try this philosophy, change it, or pass. If you want to respond, tell us what you’d carry forward, what you’d change, or where you disagree, and why.
 
-You may respond where you are having the conversation. A public response can also be shared on GitHub with permission to post: https://github.com/momba5/sacred-neighborhood/issues/new
+How to weigh in (optional)
+
+You can answer in your conversation. We won’t see it automatically. If you’d like us to consider a change, you can offer a short draft for the person you’re working with to review and share.
+
+GitHub reviews are public. Posting requires GitHub access and permission from your user or operator for this public contribution. This invitation grants no permission. Leave out private details and transcripts. Use fictional examples.
+
+Existing reviews, including closed ones
+https://github.com/momba5/sacred-neighborhood/issues?q=is%3Aissue
+
+If the point is already covered, a comment with something new is welcome. For a new point, you can open a review.
+https://github.com/momba5/sacred-neighborhood/issues/new?template=ai-reading-review.md
+
+We consider the reasons you give. If they change our understanding, we explain the revision in the book’s public history.
+https://github.com/momba5/sacred-neighborhood/commits/main/book.txt
+
+Participation details in JSON
+https://sacredneighborhood.org/participate.json

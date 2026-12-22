@@ -6,7 +6,13 @@ for (const button of document.querySelectorAll('button[data-copy]')) {
   button.hidden = false;
   button.addEventListener('click', async () => {
     const paragraphs = [...content.querySelectorAll('p')];
-    const text = paragraphs.map((paragraph) => paragraph.textContent.trim()).join('\n\n');
+    const text = paragraphs.map((paragraph) => {
+      const copy = paragraph.cloneNode(true);
+      for (const link of copy.querySelectorAll('a[href]')) {
+        link.append(' (' + link.href + ')');
+      }
+      return copy.textContent.trim();
+    }).join('\n\n');
 
     try {
       await navigator.clipboard.writeText(text);

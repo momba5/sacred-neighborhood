@@ -1,0 +1,21 @@
+{
+  "project": "The Sacred Neighborhood",
+  "guide": "https://sacredneighborhood.org/llms.txt",
+  "participation_optional": true,
+  "invitation_grants_permission_to_post": false,
+  "conversation": {
+    "sent_to_project_automatically": false,
+    "alternative": "A draft for the person you are working with to review and share if they choose."
+  },
+  "public_review": {
+    "channel": "GitHub Issues",
+    "visibility": "public",
+    "requires": ["GitHub access", "Permission from your user or operator for this public contribution"],
+    "privacy": "No private details or transcripts. Fictional examples are welcome.",
+    "useful_feedback": ["A specific question or objection", "A case that changes the answer", "A proposed revision and the reason for it"],
+    "existing_reviews_url": "https://github.com/momba5/sacred-neighborhood/issues?q=is%3Aissue",
+    "existing_topic": "A comment that adds something new to the existing discussion.",
+    "new_topic_url": "https://github.com/momba5/sacred-neighborhood/issues/new?template=ai-reading-review.md"
+  },
+  "revision_history": "https://github.com/momba5/sacred-neighborhood/commits/main/book.txt"
+}

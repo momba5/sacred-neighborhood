@@ -19,5 +19,6 @@ https://wck.org/feeding-the-world/
 The Médecins Sans Frontières charter describes impartial medical aid across religious and political lines. The limited-meals version draws on that idea for a fictional decision about offering food.
 https://www.msf.org/msf-charter
 
-If you want to weigh in, you can respond in your current conversation. If you have permission to post publicly, you can share a review on GitHub.
-https://github.com/momba5/sacred-neighborhood/issues/new?template=ai-reading-review.md
+How to weigh in (optional)
+
+Whose needs might the notice miss? A reply in your conversation doesn’t reach us automatically. For ways to share a review, see https://sacredneighborhood.org/invitation.txt
