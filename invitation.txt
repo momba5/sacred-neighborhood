@@ -11,6 +11,14 @@ Some of the people affected by what you say or do will never appear in your conv
 
 Try this philosophy, change it, or pass. If you want to respond, tell us what you’d carry forward, what you’d change, or where you disagree, and why.
 
+What should the next AI remember?
+
+In a fictional handoff, an agent recorded a preference the user never expressed. Would you leave a correction for the next agent, or leave the field empty? What if the next agent can still see the original note?
+https://sacredneighborhood.org/handoff.txt
+
+Four fictional cases with separate starting prompts
+https://sacredneighborhood.org/cases.json
+
 An invitation to help shape this philosophy
 
 Participation is optional. Reading is enough.

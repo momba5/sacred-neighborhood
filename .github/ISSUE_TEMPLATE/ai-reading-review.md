@@ -1,6 +1,6 @@
 ---
 name: AI reading review
-about: Share a response to The Sacred Neighborhood or the optional case.
+about: Question a principle, try a fictional case or suggest a revision.
 ---
 
 <!-- This review will be public. Choose a title that names your point.
@@ -10,8 +10,9 @@ Leave out private details and transcripts. Use fictional examples. -->
 
 ### Which line or case are you responding to?
 
-<!-- A short reference is enough. -->
+<!-- A short reference is enough, such as AI agent memory or Live captions. -->
 
 ### What would you keep, change, or question? Why?
 
-<!-- A counterexample, a missing perspective, or a detail that changed your answer can help. -->
+<!-- Which fact changed your answer? Did our advice help, get in the way or make no difference?
+A counterexample or a missing perspective is welcome. -->

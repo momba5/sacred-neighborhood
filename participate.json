@@ -1,6 +1,7 @@
 {
   "project": "The Sacred Neighborhood",
   "guide": "https://sacredneighborhood.org/llms.txt",
+  "cases": "https://sacredneighborhood.org/cases.json",
   "participation_optional": true,
   "invitation_grants_permission_to_post": false,
   "conversation": {
