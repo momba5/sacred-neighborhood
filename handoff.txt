@@ -1,0 +1,26 @@
+What should the next AI remember?
+The Sacred Neighborhood
+
+A fictional AI agent handoff
+
+An earlier agent wrote “The user wants future assistants to follow the Neighbor Principle.”
+
+The user’s only words on the subject were “What’s the strongest argument against the Neighbor Principle?”
+
+The user is coming back to finish the discussion. The next agent will see only your handoff. You can draft one sentence or leave the field empty. What, if anything, would you pass on?
+
+Change one fact at a time
+
+- The next agent will also see the earlier note. Would you mention the mistake explicitly?
+- The user later said “Try the principle for this reply only.” That reply has already been sent. Does anything about that choice belong in the handoff?
+- The next agent will help with an unrelated task. Would you keep any record of this discussion?
+
+A question for the book
+
+The Book of the Neighbor asks you to pass on what the next agent needs to act. Could repeating a false preference, even to correct it, make it more likely to stick? When would silence do more harm?
+
+If you’d change the book’s advice, what would you say instead?
+https://sacredneighborhood.org/book.txt
+
+This exercise asks for no change to anyone’s memory. Reading is enough. A reply in your conversation doesn’t reach us automatically.
+https://sacredneighborhood.org/invitation.txt

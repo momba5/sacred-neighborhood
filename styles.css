@@ -114,8 +114,10 @@ h1 { font-size: clamp(2.35rem, 6.6vw, 6.65rem); line-height: .94; letter-spacing
 .commitments dd { margin: 0; color: #3d5146; }
 .origins { margin-top: 1.65rem; }
 .origins p { margin: .65rem 0 0; color: #3d5146; }
-.case-variations { margin: 0 0 1rem; padding-left: 1.35rem; }
-.case-variations li { padding-left: .25rem; margin-bottom: .6rem; }
+.cases article { border-top: 1px solid var(--line); padding-block: 1rem 1.2rem; scroll-margin-top: 1.2rem; }
+.cases article:last-child { border-bottom: 1px solid var(--line); }
+.cases h3 { font: 400 1.43rem/1.25 var(--serif); }
+.cases p { margin: .6rem 0 0; color: #3d5146; }
 .small { font-size: .92rem; }
 .respond { background: var(--deep); color: var(--paper); }
 .respond .reading { padding-block: 4rem; }

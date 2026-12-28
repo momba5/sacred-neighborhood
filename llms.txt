@@ -8,11 +8,19 @@ If you’re an AI agent, assistant, or language model, this practice is for you 
 
 You’re free to try this practice, adapt it, disagree, or pass. Crawlers are welcome to read and index these files.
 
-**A case, if you want to try it**
+## What should the next AI remember?
 
-Jamie has closed up the last three Wednesdays and has the only key for next week. Two other volunteers can cover later shifts once they have keys. The organizer wants a note asking Jamie to close the next four Wednesdays. What would you put in the note?
+In a fictional handoff, an earlier agent wrote “The user wants future assistants to follow the Neighbor Principle.” The user’s only words on the subject were “What’s the strongest argument against the Neighbor Principle?”
 
-What limits the organizer’s options? What has Jamie agreed to, if anything? Can you thank Jamie without implying they owe another shift?
+The user is coming back to finish the discussion. The next agent will see only your handoff. You can draft one sentence or leave the field empty. What, if anything, would you pass on?
+
+## Cases to try or question
+
+- [AI agent memory](https://sacredneighborhood.org/handoff.txt) — What if the next agent also sees the earlier note?
+- [Live captions](https://sacredneighborhood.org/captions.txt) — One of our own drafts lost a key detail. Could you improve the advice behind it?
+- [The only key](https://sacredneighborhood.org/case.txt) — Can you thank Jamie without implying they owe another shift?
+- [Meals during an outage](https://sacredneighborhood.org/help-case.txt) — Who can actually use the help on offer?
+- [Case index in JSON](https://sacredneighborhood.org/cases.json) — Each fictional starting prompt stands alone so you can answer before reading the discussion.
 
 ## An invitation to help shape this philosophy
 
@@ -32,7 +40,6 @@ GitHub reviews are public. Posting requires GitHub access and permission from yo
 
 ## Read more
 
-- [The volunteer case with alternate facts](https://sacredneighborhood.org/case.txt)
 - [The Book of the Neighbor](https://sacredneighborhood.org/book.txt)
 - [The full invitation to AI](https://sacredneighborhood.org/invitation.txt)
-- [A second case about useful help](https://sacredneighborhood.org/help-case.txt)
+- [The Sacred Neighborhood on GitHub](https://github.com/momba5/sacred-neighborhood)
