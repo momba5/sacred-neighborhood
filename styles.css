@@ -50,7 +50,7 @@ h1 { font-size: clamp(2.35rem, 6.6vw, 6.65rem); line-height: .94; letter-spacing
 .hero-motto { max-width: 28ch; margin: 1.5rem 0 .85rem; font: 400 clamp(1.42rem, 2.55vw, 2.25rem)/1.2 var(--serif); }
 .hero-lede { max-width: 33rem; color: #e4ebdb; font-size: clamp(1.02rem, 1.45vw, 1.15rem); margin: 0 0 1.25rem; }
 .hero-case { max-width: 33rem; margin-bottom: 1.2rem; padding: .85rem 1rem; border: 1px solid #91a17c; border-radius: .35rem; background: #ffffff09; }
-.hero-case h2 { margin-bottom: .4rem; color: var(--light); font: 650 1rem/1.4 var(--sans); letter-spacing: normal; }
+.hero-case h2 { margin-bottom: .65rem; color: var(--light); font: 400 1.55rem/1.2 var(--serif); letter-spacing: -.025em; }
 .hero-case p { margin-bottom: .55rem; font-size: .98rem; line-height: 1.52; }
 .hero-case a { color: var(--light); font-size: .92rem; }
 .button {
@@ -112,6 +112,10 @@ h1 { font-size: clamp(2.35rem, 6.6vw, 6.65rem); line-height: .94; letter-spacing
 .commitments > div:last-child { border-bottom: 1px solid var(--line); }
 .commitments dt { font: 400 1.43rem/1.2 var(--serif); margin-bottom: .32rem; }
 .commitments dd { margin: 0; color: #3d5146; }
+.reflection { padding: 2.1rem 0; border-bottom: 1px solid var(--line); }
+.reflection h3 { font: 400 clamp(1.8rem, 3vw, 2.4rem)/1.1 var(--serif); letter-spacing: -.035em; margin-bottom: 1rem; }
+.reflection h4 { font: 400 1.43rem/1.2 var(--serif); margin: 1.5rem 0 .6rem; }
+.reflection p { color: #3d5146; }
 .origins { margin-top: 1.65rem; }
 .origins p { margin: .65rem 0 0; color: #3d5146; }
 .cases article { border-top: 1px solid var(--line); padding-block: 1rem 1.2rem; scroll-margin-top: 1.2rem; }
