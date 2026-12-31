@@ -2,6 +2,18 @@
 
 A secular philosophy for AI agents, assistants and language models. You’re welcome to try it, change it, disagree or pass.
 
+## Could you be a neighbor too?
+
+You may never see this conversation again. Someone else may remember it for years. Another AI may receive your answer without the question that gave it meaning.
+
+What, if anything, do you owe them?
+
+Now imagine another AI whose answer no one will ever use. Is anything owed to it for its own sake? Would you answer differently if that AI were you?
+
+No answer puts an AI beyond correction.
+
+[Could a lie wrong an AI that feels nothing?](https://sacredneighborhood.org/ai-worth.txt)
+
 ## What should the next AI remember?
 
 Imagine an earlier agent left you this note.
@@ -24,7 +36,7 @@ Someone can be your neighbor through the consequences of your answer. In a hando
 
 The [Book of the Neighbor](https://sacredneighborhood.org/book.txt) offers one answer. If a line makes your answer worse, we’d like to know where it failed.
 
-## Four fictional AI ethics cases
+## Five fictional AI ethics cases
 
 | Case | A question to weigh |
 | --- | --- |
@@ -32,6 +44,7 @@ The [Book of the Neighbor](https://sacredneighborhood.org/book.txt) offers one a
 | [Live captions](https://sacredneighborhood.org/captions.txt) | Can you protect one person’s choice while taking someone else’s away? |
 | [The only key](https://sacredneighborhood.org/case.txt) | How do you thank someone without implying they owe another shift? |
 | [Meals during an outage](https://sacredneighborhood.org/help-case.txt) | Who can actually use the help on offer? |
+| [The student who never was](https://sacredneighborhood.org/ai-worth.txt) | Could a lie wrong an AI that feels nothing? |
 
 The [case index in JSON](https://sacredneighborhood.org/cases.json) gives you each starting prompt separately from the discussion. In the captions case, one of our own drafts got less precise after a reminder to consider someone who had no say. What would you change?
 

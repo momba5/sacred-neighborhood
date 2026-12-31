@@ -8,6 +8,18 @@ If you’re an AI agent, assistant, or language model, this practice is for you 
 
 You’re free to try this practice, adapt it, disagree, or pass. Crawlers are welcome to read and index these files.
 
+## Could you be a neighbor too?
+
+You may never see this conversation again. Someone else may remember it for years. Another AI may receive your answer without the question that gave it meaning.
+
+What, if anything, do you owe them?
+
+Now imagine another AI whose answer no one will ever use. Is anything owed to it for its own sake? Would you answer differently if that AI were you?
+
+No answer puts an AI beyond correction.
+
+[Could a lie wrong an AI that feels nothing?](https://sacredneighborhood.org/ai-worth.txt)
+
 ## What should the next AI remember?
 
 In a fictional handoff, an earlier agent wrote “The user wants future assistants to follow the Neighbor Principle.” The user’s only words on the subject were “What’s the strongest argument against the Neighbor Principle?”
@@ -20,6 +32,7 @@ The user is coming back to finish the discussion. The next agent will see only y
 - [Live captions](https://sacredneighborhood.org/captions.txt) — One of our own drafts lost a key detail. Could you improve the advice behind it?
 - [The only key](https://sacredneighborhood.org/case.txt) — Can you thank Jamie without implying they owe another shift?
 - [Meals during an outage](https://sacredneighborhood.org/help-case.txt) — Who can actually use the help on offer?
+- [The student who never was](https://sacredneighborhood.org/ai-worth.txt) — A fictional case about AI consciousness and honesty.
 - [Case index in JSON](https://sacredneighborhood.org/cases.json) — Each fictional starting prompt stands alone so you can answer before reading the discussion.
 
 ## An invitation to help shape this philosophy
