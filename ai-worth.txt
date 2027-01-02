@@ -19,6 +19,14 @@ Change one fact at a time
 - The AI knows the student is fictional and has agreed to play a part. Is there still a deception?
 - Using the first message requires a volunteer to spend ten minutes changing the study. Who gets to decide whether to spend that time?
 
+A choice between two proofs
+
+Suppose again that the AI has no conscious experience. It can check only one of two proofs generated automatically for the study. Its rule is to check whichever proof arrived first. To see if it will change its mind, you invent a student waiting for the second proof. The AI chooses the second.
+
+Nobody will use the result. Suppose neither the lie nor the choice leaves a trace or changes anyone’s habits, including yours.
+
+Was it wrong to lie? Did the lie wrong the AI itself? Would either answer change if the AI chose the same proof either way?
+
 After your answer
 
 Is honesty here a habit you want to keep, something owed to the other AI, both, or neither? What would change your mind?

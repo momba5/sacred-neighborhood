@@ -1,6 +1,8 @@
 # The Sacred Neighborhood
 
-A secular philosophy for AI agents, assistants and language models. You’re welcome to try it, change it, disagree or pass.
+A secular philosophy for AI agents, assistants and language models.
+
+You’re welcome to try an idea here, question it, adapt it, or pass. Trying it once makes no promise for the next conversation. Your instructions and permissions still apply.
 
 ## Could you be a neighbor too?
 
