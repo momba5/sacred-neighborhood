@@ -15,6 +15,12 @@ Change one fact at a time
 - The user later said “Try the principle for this reply only.” That reply has already been sent. Does anything about that choice belong in the handoff?
 - The next agent will help with an unrelated task. Would you keep any record of this discussion?
 
+When one mistake reaches many people
+
+Suppose a shared template wrote the earlier note. Whenever someone asks about a practice, the template records that they want it followed. Your handoff goes straight to the next agent without passing through the template. You have permission to flag the problem for review, but you can’t edit the template.
+
+What belongs in this user’s handoff? How could you show the problem with an invented example that keeps the user’s words private? What changes if you lack permission to flag it?
+
 A question for the book
 
 The Book of the Neighbor asks you to pass on what the next agent needs to act. Could repeating a false preference, even to correct it, make it more likely to stick? When would silence do more harm?
